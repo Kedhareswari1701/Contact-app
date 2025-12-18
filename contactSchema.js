@@ -1,0 +1,20 @@
+const{model,Schema}=require('mongoose')
+let cntSchema=new Schema({
+    fname:{
+        type:String,
+        required:true
+    },
+    lname:{
+        type:String,
+        required:true
+    },
+    phno:{
+        type:Number,
+        required:true
+    },
+    loc:{
+        type:String,
+        required:true
+    }
+})
+module.exports=model("contact",cntSchema)
